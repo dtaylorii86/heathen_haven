@@ -1,0 +1,144 @@
+.active {
+  font-family: "Caudex";
+  font-weight: 700;
+  font-size: 1.5em !important;
+  text-decoration: underline;
+}
+
+.banner {
+  background-color: #666;
+  text-align: center;
+  border: none;
+}
+
+body {
+  background-color: #999;
+}
+
+.carousel {
+  width: 75%;
+  margin: auto;
+}
+
+.carousel-inner {
+  background-color: #333;
+  background-image: url('../images/heathen_background.png');
+}
+
+.content {
+  font-family: "Noto Sans Runic", sans-serif;
+  font-size: 22px;
+  margin-top: auto;
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: auto;
+  text-indent: 50px;
+}
+
+.copyright {
+  text-align: center;
+  color: #FFF;
+}
+
+.footer {
+  background-color: #666 !important;
+  color: #FFF;
+}
+
+.gods {
+  font-family: "Caudex", sans-serif;
+  font-size: 2.5em;
+  text-align: center;
+}
+
+.god-image {
+  display: block;
+  margin: auto;
+  width: 40% !important;
+}
+
+.god-info {
+  font-family: "Noto Sans Runic", sans-serif;
+  font-size: 18px;
+}
+
+hr {
+  width: 100%;
+  height: 10px;
+  background-color: #000;
+  border: none;
+}
+
+.info {
+  font-family: "Noto Sans Runic" sans-serif;
+  font-size: 12px;
+  color: #FFF;
+}
+
+.invocation {
+  text-align: center;
+}
+
+.logo {
+  width: 15%;
+  display: block;
+  float: left;
+  margin: auto;
+}
+
+.navbar {
+  background-color: #666 !important;
+}
+
+.nav-link {
+  font-family: "Caudex";
+  font-weight: 700;
+  font-size: 1.25em;
+  text-align: left;
+}
+
+.pantheon {
+  font-size: 5em;
+  text-decoration: underline;
+  text-align: center;
+}
+
+.social {
+  float: right;
+  margin-left: auto;
+  margin-right: 0;
+  padding: 5px;
+  text-align: right;
+  color: #FFF;
+}
+
+/*Font Classes*/
+.caudex-regular {
+  font-family: "Caudex", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.caudex-bold {
+  font-family: "Caudex", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.caudex-regular-italic {
+  font-family: "Caudex", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.caudex-bold-italic {
+  font-family: "Caudex", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.noto-sans-runic-regular {
+  font-family: "Noto Sans Runic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
